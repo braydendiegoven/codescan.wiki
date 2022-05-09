@@ -43,7 +43,7 @@ DAST tools are not as efficient. They fix the code by offering improvements that
 ## Do You Need a Static Code Analysis for Apex?
 Apex has become popular as the programming language allows users to interact with data in Salesforce. Organizations can enjoy more flexibility in their customization efforts of Salesforce. 
 
-You may wonder why you need Salesforce static code analysis for Apex when it already comes with a unit test framework for examining test code coverage and functionality. The answer is simple.
+You may wonder why you need [salesforce static code analysis](https://www.codescan.io/blog/do-i-really-need-static-code-analysis-for-salesforce/) for Apex when it already comes with a unit test framework for examining test code coverage and functionality. The answer is simple.
 
 Unit tests are vital for demonstrating the intended behavior of your code. It also helps establish its functional correctness.
 They also make it easier to change the code. When you write modular codes that are loosely coupled, the tool sends out an early warning of potential bugs that might make their way into the code while making any changes. Code coverage also ensures that the bulk of your Apex is under test.
